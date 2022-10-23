@@ -19,10 +19,3 @@ My client is technically Rob (Zomber) but feel free to ask any teacher because i
 * I didn't actually get around to making any unit tests. Please just run & see if the output is expected.
 > * This may help, should you decide you wanted some tests: https://medium.com/geekculture/taking-away-the-pain-from-unit-testing-in-google-apps-script-98f2feee281d.
 
-***
-## Notes From Client(s) (mostly Rob)
-* Make the setup instructions for teachers easier.
-* Regarding the reformatter, many teachers will be changing their formats next semester/year because they're just trying out a lot of things; said to me to disregard the reformatter for now. Feel free to check back in with him, or make the reformatter work with Alexa's format (which has Canvas Outcomes properly set up).
-* Wes said integration with mynueva page not possible for students to work on.
-> * However, the Tech Office/equiv. was working on something that would integrate, using his rubric format as template. (Thus he said to prioritize compatibility with other teachers' rubrics' quirks.)
-
