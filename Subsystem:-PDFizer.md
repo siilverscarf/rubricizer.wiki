@@ -1,4 +1,4 @@
-_This is the second half of the Rubricizer; it operates mainly in the Rubric tab & cycles through students and saves the resulting rubric as a PDF._
+> _This is the second half of the Rubricizer; it operates mainly in the Rubric tab & cycles through students and saves the resulting rubric as a PDF._
 
 Notes:
 * Been ignoring errors that happen after the "completed pdf_izer" message is logged.
