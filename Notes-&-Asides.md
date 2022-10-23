@@ -2,7 +2,9 @@ Currently, only the PDFizer half of the Rubricizer is implemented.
 
 My client is technically Rob (Zomber) but feel free to ask any teacher because it's applicable to them as well (presumably).
 
-* ## Notes & Asides
+
+***
+
 * This code was created specifically referencing Rob's Newbric Template GSheet for Intro to Fab.
 * GApp Scripts' Particulars:
 > * Don't forget to save your work; unlike other Google products, I do not think Scripts auto-saves.
