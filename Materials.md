@@ -15,7 +15,7 @@ PDF of Computer Vision Rubric `(updated Sun, 23 OCT 2022)`: [Computer Vision New
 
 
 ***
-### File downloads
+### Misc file downloads
 
 Instructions Given to Rob on How to Run The Rubricizer `(updated Sun, 23 OCT 2022)`:
 [teacher instructions.pdf](https://github.com/anychen004/rubricizer/files/9845925/teacher.instructions.pdf)
