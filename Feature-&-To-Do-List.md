@@ -13,3 +13,7 @@
 > * Deploying. How to get this to work?
 > * Extended UI (mostly for reformatter settings), as opposed to referencing another GSheet tab.
 > * Do edge-case testing
+
+## Drawing:
+<img width="954" alt="Screen Shot 2022-10-23 at 12 42 58 AM" src="https://user-images.githubusercontent.com/58009794/197380439-14b817d0-2bd3-4b05-bd62-9782bd520fe2.png">
+
