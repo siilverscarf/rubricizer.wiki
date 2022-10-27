@@ -1,9 +1,9 @@
 ## Initial User Story
 * Rob is a teacher
 > * He considers the rubric-making process not hard work, but tedious and boring (and mistakes are more likely when bored)
-* He can't make stuff as of yet (self-diagnosed) but he can use the made stuff
-> * Has/will have soon background knowledge about coding (python)
+* Has basic background knowledge about coding (Python)
 * Even expediting one of the eight steps would be hugely helpful
+* Web-based would be better than a downloaded app, if both had the same functionalities (the less stuff to download the better)
 
 
 * Wes gets canvas numbers by:
