@@ -31,7 +31,7 @@ In the spreadsheet, puts pop-up prompts for the user to enter information in (wh
 
 The main loop of the PDFizer. Iterates through students by way of changing the # in cell A1 of the Rubric tab (which has some GSheets lookup functions going on, and will autofill the grades of the student with that # as student ID), and calls createPDF for each.
 
-**Logs:** begin/end messages, whether the function's already been run, & the name of the student.
+**Logs:** begin/end messages, the name of the student.
 
 ***
 ### "pdf_createPDF"
@@ -43,7 +43,7 @@ The main loop of the PDFizer. Iterates through students by way of changing the #
 3. Name to save PDFs as
 4. Name of GDrive folder to save the PDF to
 
-The function that actually does everything. Creates the PDF by opening the URL of the spreadsheet with "/export" & print settings at the end, then saves a file of that to the GDrive folder given by "getFolderByName". Includes a retry-after-delay loop with a constant sleep time of 3000 milliseconds. to handle Error 429 "Too Many Requests"s.
+The function that actually does everything. Creates the PDF by opening the URL of the spreadsheet with "/export" & print settings at the end, then saves a file of that to the GDrive folder given by "getFolderByName". Includes a retry-after-delay loop with a constant sleep time of 10 sec, to handle Error 429 "Too Many Requests"s.
 
 **Logs:** begin/end messages, the range of cells captured in the PDF, if an error is caught by the retry-after-delay loop and how many times it's retried.
 
