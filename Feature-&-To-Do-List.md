@@ -4,7 +4,7 @@
 
 ## To-Do?
 * De-scuff code.
-> * Better Error 429 "Too Many Requests" handling w/ retry-after header and/or exponential backoff. Also check to see if the current implementation works at all.
+> * Better Error 429 "Too Many Requests" handling w/ retry-after header and/or exponential backoff.
 > * Put in more defaults and/or case-handlers.
 * Reformatter
 > * Compatibility with different types of raw canvas exports.
