@@ -1,6 +1,6 @@
 Currently, only the PDFizer half of the Rubricizer is implemented.
 
-My client is technically Rob (Zomber) but feel free to ask any teacher because it's applicable to them as well (presumably).
+My client is technically Rob Zomber but feel free to ask any teacher because it's applicable to them as well (presumably).
 
 
 ***
