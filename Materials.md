@@ -1,6 +1,8 @@
 ### **GSheet Rubric Template(s)**
 Copy-Sharelink to Intro To Fab GSheet: [https://docs.google.com/spreadsheets/d/1Lna5zkWEDBz7JHKedSGNAg6jZF6kRQb0NFl9EJjfsEY/copy](https://docs.google.com/spreadsheets/d/1Lna5zkWEDBz7JHKedSGNAg6jZF6kRQb0NFl9EJjfsEY/copy)
 
+If you copy this you'll also copy over the Apps Script, which is convenient.
+
 ***
 ### Raw Canvas Export .CSVs (anonymized)
 Rob's Intro to CAD Export `(updated Sun, 23 OCT 2022)`: 
