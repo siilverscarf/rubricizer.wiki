@@ -1,3 +1,4 @@
 Welcome to the rubricizer wiki!
 
-[Uploading upates to documentation.pdf…](.pdf of updates since last version)
+
+[updates to documentation.pdf](https://github.com/anychen004/rubricizer/files/10241266/upates.to.documentation.pdf)
